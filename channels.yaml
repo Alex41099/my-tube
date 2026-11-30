@@ -1,0 +1,8 @@
+settings:
+  max_videos_per_channel: 15
+  max_age_days: 365
+  shorts: false
+
+channels: []
+
+tags: {}
