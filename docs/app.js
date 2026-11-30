@@ -64,8 +64,8 @@
 
     for (const v of filtered) {
       const card = document.createElement("article");
-      card.className = "card";
-      card.addEventListener("click", () => openPlayer(v.video_id));
+      card.className = v.is_short ? "card card--short" : "card";
+      card.addEventListener("click", () => openPlayer(v.video_id, !!v.is_short));
 
       const img = document.createElement("img");
       img.className = "thumb";
@@ -94,13 +94,14 @@
     }
   }
 
-  function openPlayer(videoId) {
+  function openPlayer(videoId, isShort) {
     frame.innerHTML = "";
     const iframe = document.createElement("iframe");
     iframe.src = EMBED(videoId);
     iframe.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture";
     iframe.allowFullscreen = true;
     frame.appendChild(iframe);
+    overlay.classList.toggle("player-overlay--short", !!isShort);
     overlay.hidden = false;
     document.body.style.overflow = "hidden";
   }

@@ -90,6 +90,11 @@ header h1 {
   object-fit: cover;
 }
 
+.card--short .thumb {
+  aspect-ratio: 9 / 16;
+  object-position: center;
+}
+
 .card .body {
   padding: 10px 12px 12px;
 }
@@ -168,6 +173,14 @@ footer {
   background: #000;
   border-radius: 10px;
   overflow: hidden;
+}
+
+.player-overlay--short .player-wrap {
+  max-width: 420px;
+}
+
+.player-overlay--short .player-frame {
+  aspect-ratio: 9 / 16;
 }
 
 .player-frame iframe {

@@ -20,8 +20,10 @@ CHANNELS_FILE = ROOT / "channels.yaml"
 FEED_FILE = ROOT / "docs" / "feed.json"
 
 RSS_URL = "https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
-WATCH_URL = "https://www.youtube.com/watch?v={video_id}"
+SHORTS_URL = "https://www.youtube.com/shorts/{video_id}"
 THUMB_URL = "https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+
+SHORTS_MODES = ("exclude", "only", "include")
 
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
@@ -64,7 +66,17 @@ def load_config() -> dict:
 
     max_videos = int(settings.get("max_videos_per_channel", 15))
     max_age_days = int(settings.get("max_age_days", 365))
-    exclude_shorts = bool(settings.get("shorts") is False)
+    shorts_raw = settings.get("shorts", "exclude")
+    if shorts_raw is False:
+        shorts_mode = "exclude"
+    elif shorts_raw is True:
+        shorts_mode = "include"
+    elif isinstance(shorts_raw, str) and shorts_raw in SHORTS_MODES:
+        shorts_mode = shorts_raw
+    else:
+        raise ConfigError(
+            f"`shorts` must be one of {SHORTS_MODES} (or boolean), got {shorts_raw!r}"
+        )
 
     seen_ids: set[str] = set()
     normalized_channels = []
@@ -95,7 +107,7 @@ def load_config() -> dict:
     return {
         "max_videos_per_channel": max_videos,
         "max_age_days": max_age_days,
-        "exclude_shorts": exclude_shorts,
+        "shorts_mode": shorts_mode,
         "channels": normalized_channels,
         "tags": tags_dict,
     }
@@ -118,13 +130,12 @@ def fetch(url: str) -> bytes:
     raise last_err
 
 
-def is_short_heuristic(video_id: str) -> bool:
-    """Heuristic: a video is a Short if YouTube redirects /watch?v=ID to /shorts/ID.
+def is_short(video_id: str) -> bool | None:
+    """Probe /shorts/{id}: 200 OK = is a Short; 303 redirect to /watch = regular.
 
-    Checks via HEAD-like request without following redirects.
-    This costs one request per video but is the only reliable signal from RSS alone.
+    Returns None on network error so the caller can decide (keep or drop).
     """
-    url = WATCH_URL.format(video_id=video_id)
+    url = SHORTS_URL.format(video_id=video_id)
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
 
     class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -134,14 +145,14 @@ def is_short_heuristic(video_id: str) -> bool:
     opener = urllib.request.build_opener(NoRedirect)
     try:
         with opener.open(req, timeout=REQUEST_TIMEOUT) as resp:
-            location = resp.headers.get("Location", "")
-            return "/shorts/" in (location or "")
+            return resp.status == 200
     except urllib.error.HTTPError as e:
-        location = e.headers.get("Location", "") if e.headers else ""
-        return "/shorts/" in (location or "")
+        if e.code in (301, 302, 303, 307, 308):
+            return False
+        return e.code == 200
     except Exception as e:
         log.warning("shorts check failed for %s: %s", video_id, e)
-        return False
+        return None
 
 
 def parse_feed(xml_bytes: bytes) -> list[dict]:
@@ -173,11 +184,11 @@ def build() -> int:
         return 2
 
     log.info(
-        "config: %d channel(s), max_videos=%d, max_age_days=%d, exclude_shorts=%s",
+        "config: %d channel(s), max_videos=%d, max_age_days=%d, shorts=%s",
         len(cfg["channels"]),
         cfg["max_videos_per_channel"],
         cfg["max_age_days"],
-        cfg["exclude_shorts"],
+        cfg["shorts_mode"],
     )
 
     now = datetime.now(timezone.utc)
@@ -216,9 +227,15 @@ def build() -> int:
             if not vid or vid in all_videos:
                 continue
 
-            if cfg["exclude_shorts"] and is_short_heuristic(vid):
-                log.info("skip short: %s (%s)", vid, entry["title"])
-                continue
+            short = None
+            if cfg["shorts_mode"] != "include":
+                short = is_short(vid)
+                if cfg["shorts_mode"] == "exclude" and short is True:
+                    log.info("skip short: %s (%s)", vid, entry["title"])
+                    continue
+                if cfg["shorts_mode"] == "only" and short is not True:
+                    log.info("skip non-short: %s (%s)", vid, entry["title"])
+                    continue
 
             all_videos[vid] = {
                 "video_id": vid,
@@ -228,6 +245,7 @@ def build() -> int:
                 "tags": ch["tags"],
                 "published": entry["published"],
                 "thumbnail": THUMB_URL.format(video_id=vid),
+                "is_short": bool(short) if short is not None else False,
             }
             kept += 1
 
