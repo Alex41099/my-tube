@@ -12,7 +12,7 @@
     activeTags: new Set(),
   };
 
-  const EMBED = (id) => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&modestbranding=1`;
+  const EMBED = (id) => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?rel=0&modestbranding=1&playsinline=1`;
 
   function fmtDate(iso) {
     try {
