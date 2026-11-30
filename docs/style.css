@@ -137,6 +137,10 @@ footer {
   padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
 }
 
+.player-overlay[hidden] {
+  display: none;
+}
+
 .player-wrap {
   width: 100%;
   max-width: 900px;
