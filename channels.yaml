@@ -3,6 +3,10 @@ settings:
   max_age_days: 365
   shorts: false
 
-channels: []
+channels:
+  - id: UCHnyfMqiRRG1u-2MsSQLbXA
+    name: Veritasium
+    tags: [science]
 
-tags: {}
+tags:
+  science: Наука
