@@ -7,6 +7,16 @@ channels:
   - id: UCHnyfMqiRRG1u-2MsSQLbXA
     name: Veritasium
     tags: [science]
+  - id: UC2BoMmoR5HSmz5-oS8_1ENw
+    name: Jimmy Darts
+    tags: [kindness]
+  - id: UCV60-YzrBdQBKHxvgeu9sIw
+    name: MDMotivator
+    tags: [kindness]
+  - id: UCQK6ce8AcTtD-PWGofDFYcQ
+    name: Isaiah Garza
+    tags: [kindness]
 
 tags:
   science: Наука
+  kindness: Помощь людям
