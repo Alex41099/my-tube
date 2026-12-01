@@ -1,10 +1,46 @@
 {
-  "generated_at": "2026-11-30T14:41:51.493696+00:00",
+  "generated_at": "2026-12-01T23:33:32.903188+00:00",
   "tags": {
     "science": "Наука",
     "kindness": "Помощь людям"
   },
   "videos": [
+    {
+      "video_id": "oHvdyQZ6hiM",
+      "title": "“I work 2 jobs” 💔🥺 @Expedia",
+      "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
+      "channel_name": "Jimmy Darts",
+      "tags": [
+        "kindness"
+      ],
+      "published": "2026-12-01T20:15:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oHvdyQZ6hiM/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "video_id": "3rlrhxe_TMw",
+      "title": "Giving a mom with cancer $10,000",
+      "channel": "UCQK6ce8AcTtD-PWGofDFYcQ",
+      "channel_name": "Isaiah Garza",
+      "tags": [
+        "kindness"
+      ],
+      "published": "2026-12-01T17:49:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3rlrhxe_TMw/hqdefault.jpg",
+      "is_short": true
+    },
+    {
+      "video_id": "EAuscabJPAk",
+      "title": "Why do the astronauts on the ISS float?",
+      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_name": "Veritasium",
+      "tags": [
+        "science"
+      ],
+      "published": "2026-12-01T14:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EAuscabJPAk/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "video_id": "cEA7LjNxNww",
       "title": "“I have $400,000 dollars for you” 🥹❤️",
@@ -390,18 +426,6 @@
       "is_short": true
     },
     {
-      "video_id": "6U6Z6pb6ewI",
-      "title": "When you lose weight where does it go?",
-      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_name": "Veritasium",
-      "tags": [
-        "science"
-      ],
-      "published": "2026-10-15T13:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6U6Z6pb6ewI/hqdefault.jpg",
-      "is_short": true
-    },
-    {
       "video_id": "IN9j7WT7rx0",
       "title": "“My girls are gonna be in a car with AC” 🥹❤️",
       "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
@@ -411,18 +435,6 @@
       ],
       "published": "2026-10-14T19:18:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IN9j7WT7rx0/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "e1corYy7jP4",
-      "title": "“He had a diving accident” 🥺❤️",
-      "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
-      "channel_name": "Jimmy Darts",
-      "tags": [
-        "kindness"
-      ],
-      "published": "2026-10-11T19:49:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/e1corYy7jP4/hqdefault.jpg",
       "is_short": true
     },
     {
@@ -591,18 +603,6 @@
       ],
       "published": "2025-12-21T00:00:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/iHHcMMQFZBs/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "84pp_Zlm6UI",
-      "title": "Hugh Jackman gives students a Christmas dream come true 🥹❤️",
-      "channel": "UCQK6ce8AcTtD-PWGofDFYcQ",
-      "channel_name": "Isaiah Garza",
-      "tags": [
-        "kindness"
-      ],
-      "published": "2025-12-17T16:37:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/84pp_Zlm6UI/hqdefault.jpg",
       "is_short": true
     }
   ]
