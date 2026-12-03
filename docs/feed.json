@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-01T23:33:32.903188+00:00",
+  "generated_at": "2026-12-03T04:41:53.009703+00:00",
   "tags": {
     "science": "Наука",
     "kindness": "Помощь людям"
   },
   "videos": [
+    {
+      "video_id": "WXFd6mxtANI",
+      "title": "“I’m a veteran, I’ve always loved serving others” 🥹♥️ @MDMotivator @Expedia",
+      "channel": "UCV60-YzrBdQBKHxvgeu9sIw",
+      "channel_name": "MDMotivator",
+      "tags": [
+        "kindness"
+      ],
+      "published": "2026-12-02T19:35:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WXFd6mxtANI/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "video_id": "oHvdyQZ6hiM",
       "title": "“I work 2 jobs” 💔🥺 @Expedia",
@@ -31,7 +43,7 @@
     },
     {
       "video_id": "EAuscabJPAk",
-      "title": "Why do the astronauts on the ISS float?",
+      "title": "Why do astronauts on the International Space Station float?",
       "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
       "channel_name": "Veritasium",
       "tags": [
@@ -390,18 +402,6 @@
       "is_short": true
     },
     {
-      "video_id": "lAzd-7qLmIU",
-      "title": "“We have $200,000 for you” 🥹❤️  @MDMotivator ⁨@KygoMusic",
-      "channel": "UCV60-YzrBdQBKHxvgeu9sIw",
-      "channel_name": "MDMotivator",
-      "tags": [
-        "kindness"
-      ],
-      "published": "2026-10-19T18:48:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lAzd-7qLmIU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
       "video_id": "_Vxnpjd_vqk",
       "title": "“I’m homeless I got three kids” 🥺💔",
       "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
@@ -411,18 +411,6 @@
       ],
       "published": "2026-10-15T22:15:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_Vxnpjd_vqk/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "_NqMcS24M8Q",
-      "title": "“We want to help you with a fresh start” 🥹❤️  @MDMotivator @LilBabyATL",
-      "channel": "UCV60-YzrBdQBKHxvgeu9sIw",
-      "channel_name": "MDMotivator",
-      "tags": [
-        "kindness"
-      ],
-      "published": "2026-10-15T16:49:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_NqMcS24M8Q/hqdefault.jpg",
       "is_short": true
     },
     {
