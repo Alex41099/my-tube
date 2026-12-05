@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-04T05:46:30.704498+00:00",
+  "generated_at": "2026-12-05T14:04:07.779599+00:00",
   "tags": {
     "science": "Наука",
     "kindness": "Помощь людям"
   },
   "videos": [
+    {
+      "video_id": "Cg6ROOBmBOk",
+      "title": "This Rock is Made of Asbestos…",
+      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_name": "Veritasium",
+      "tags": [
+        "science"
+      ],
+      "published": "2026-12-04T16:12:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cg6ROOBmBOk/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "video_id": "WXFd6mxtANI",
       "title": "“I’m a veteran, I’ve always loved serving others” 🥹♥️ @MDMotivator @Expedia",
@@ -375,18 +387,6 @@
       ],
       "published": "2026-10-22T21:13:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZWJQFK3_9-A/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "wxLc-gFORPQ",
-      "title": "Is there something faster than light?",
-      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_name": "Veritasium",
-      "tags": [
-        "science"
-      ],
-      "published": "2026-10-22T13:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wxLc-gFORPQ/hqdefault.jpg",
       "is_short": true
     },
     {
