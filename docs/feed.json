@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-08T16:20:17.566658+00:00",
+  "generated_at": "2026-12-09T18:44:16.544272+00:00",
   "tags": {
     "science": "Наука",
     "kindness": "Помощь людям"
   },
   "videos": [
+    {
+      "video_id": "2i-S2N7cENw",
+      "title": "What produces most of the oxygen on Earth?",
+      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "channel_name": "Veritasium",
+      "tags": [
+        "science"
+      ],
+      "published": "2026-12-09T14:38:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2i-S2N7cENw/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "video_id": "axnsO30oyxA",
       "title": "“I currently live in a hotel” 🥺💔",
@@ -351,18 +363,6 @@
       ],
       "published": "2026-10-27T21:01:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/YReV28guzMc/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "Kap7mRzr13w",
-      "title": "Why doesn't your heart get tired like other muscles do?",
-      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_name": "Veritasium",
-      "tags": [
-        "science"
-      ],
-      "published": "2026-10-27T14:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Kap7mRzr13w/hqdefault.jpg",
       "is_short": true
     },
     {
