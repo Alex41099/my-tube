@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-18T10:58:11.683916+00:00",
+  "generated_at": "2026-12-19T10:30:25.195154+00:00",
   "tags": {
     "science": "Наука",
     "kindness": "Помощь людям"
   },
   "videos": [
+    {
+      "video_id": "8IiTqS9sTuQ",
+      "title": "“Looking at shelters right now” 🥺💔",
+      "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
+      "channel_name": "Jimmy Darts",
+      "tags": [
+        "kindness"
+      ],
+      "published": "2026-12-18T20:21:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8IiTqS9sTuQ/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "video_id": "QazQbr7aFWo",
       "title": "Why does everything important run on Linux?",
@@ -411,18 +423,6 @@
       ],
       "published": "2026-10-27T21:01:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/YReV28guzMc/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "FUX3l4p_xv0",
-      "title": "“We can eat dinner tonight” 😭❤️",
-      "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
-      "channel_name": "Jimmy Darts",
-      "tags": [
-        "kindness"
-      ],
-      "published": "2026-10-23T21:43:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FUX3l4p_xv0/hqdefault.jpg",
       "is_short": true
     },
     {
