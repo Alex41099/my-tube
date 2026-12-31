@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-12-30T12:36:47.173402+00:00",
+  "generated_at": "2026-12-31T12:54:30.707955+00:00",
   "tags": {
     "science": "Наука",
     "kindness": "Помощь людям"
   },
   "videos": [
+    {
+      "video_id": "a7vw8iSHqB0",
+      "title": "“I spent my last money to buy these shoes” 🥺💔",
+      "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
+      "channel_name": "Jimmy Darts",
+      "tags": [
+        "kindness"
+      ],
+      "published": "2026-12-30T18:10:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/a7vw8iSHqB0/hqdefault.jpg",
+      "is_short": true
+    },
     {
       "video_id": "wemWOL3Gkdc",
       "title": "“You’ll never walk alone” 🥹♥️ @MDMotivator  @LiverpoolFC @premierleague",
@@ -423,30 +435,6 @@
       ],
       "published": "2026-11-06T14:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rL0qEmTRI-I/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "KdSxIGgJlzU",
-      "title": "“I have $300,000 dollars for you” 🥹❤️",
-      "channel": "UC2BoMmoR5HSmz5-oS8_1ENw",
-      "channel_name": "Jimmy Darts",
-      "tags": [
-        "kindness"
-      ],
-      "published": "2026-11-04T23:36:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KdSxIGgJlzU/hqdefault.jpg",
-      "is_short": true
-    },
-    {
-      "video_id": "xlNKNnXdtN4",
-      "title": "These ponds help support half the people on Earth",
-      "channel": "UCHnyfMqiRRG1u-2MsSQLbXA",
-      "channel_name": "Veritasium",
-      "tags": [
-        "science"
-      ],
-      "published": "2026-11-02T14:00:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xlNKNnXdtN4/hqdefault.jpg",
       "is_short": true
     },
     {
